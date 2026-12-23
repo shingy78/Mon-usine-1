@@ -1,0 +1,15 @@
+{
+  "name": "Atelier 0 - Mini-usine",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "Mini-usine", "onAutoForward": "notify" }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "files.autoSave": "afterDelay"
+      }
+    }
+  }
+}
